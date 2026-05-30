@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.pokstad.mousechords</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/bin/mousechords</string>
+        <string>translate</string>
+    </array>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- Interactive => scheduled like a foreground UI app, important for event taps -->
+    <key>ProcessType</key>
+    <string>Interactive</string>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/mousechords.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/mousechords.err.log</string>
+</dict>
+</plist>

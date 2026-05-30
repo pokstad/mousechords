@@ -1,0 +1,10 @@
+{
+  "mappings": [
+    { "button": 4, "key": "]", "modifiers": ["cmd"] },
+    { "button": 3, "key": "[", "modifiers": ["cmd"] }
+  ],
+  "chords": [
+    { "hold": 6, "press": 0, "key": "left",  "modifiers": ["cmd", "shift"] },
+    { "hold": 6, "press": 1, "key": "right", "modifiers": ["cmd", "shift"] }
+  ]
+}
